@@ -1,0 +1,113 @@
+/* Paper stays legible in either desktop theme. Dialogs retain the system style. */
+window.wp-note .wp-sheet {
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px alpha(currentColor, .08);
+}
+window.wp-note.maximized .wp-sheet, window.wp-note.fullscreen .wp-sheet {
+  border-radius: 0;
+}
+window.wp-note .wp-bar {
+  padding: 5px 7px;
+}
+window.wp-note .wp-grip {
+  min-width: 39px;
+  min-height: 4px;
+  background-color: alpha(currentColor, .20);
+  border-radius: 8px;
+}
+window.wp-note .wp-footer, window.wp-note .wp-tasks {
+  border-top: 1px solid alpha(currentColor, .11);
+}
+window.wp-note .wp-icon, window.wp-note .wp-more > button {
+  min-height: 32px;
+  min-width: 32px;
+  padding: 0;
+  border-radius: 10px;
+  opacity: .76;
+  box-shadow: none;
+  background-color: transparent;
+}
+window.wp-note .wp-icon:hover, window.wp-note .wp-more > button:hover,
+window.wp-note .wp-more > button:checked {
+  opacity: 1;
+  background-color: alpha(currentColor, .10);
+}
+window.wp-note .wp-icon:active, window.wp-note .wp-more > button:active {
+  background-color: alpha(currentColor, .16);
+}
+window.wp-note .wp-body, window.wp-note .wp-body text, window.wp-note .wp-entry,
+window.wp-note .wp-checklist, window.wp-note .wp-checklist row {
+  background-color: transparent;
+  box-shadow: none;
+  border: none;
+}
+window.wp-note .wp-title {
+  margin: 0 10px;
+  padding: 0 7px;
+  font-weight: 700;
+}
+window.wp-note .wp-task {
+  margin: 2px 9px 2px 13px;
+}
+window.wp-note .wp-entry:focus-within {
+  background-color: alpha(currentColor, .045);
+  outline: none;
+}
+window.wp-note .wp-entry:focus-visible, window.wp-note .wp-icon:focus-visible,
+window.wp-note .wp-more > button:focus-visible {
+  outline: 2px solid alpha(currentColor, .7);
+  outline-offset: -2px;
+}
+window.wp-note .wp-palette {
+  margin: 10px;
+}
+window.wp-note .wp-swatch {
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .14);
+  color: #302e2a;
+}
+window.wp-note .wp-swatch:hover {
+  box-shadow: inset 0 0 0 2px alpha(currentColor, .45);
+}
+window.wp-note .wp-c0 { background-color: #fff2b3; }
+window.wp-note .wp-c1 { background-color: #cbe6ff; }
+window.wp-note .wp-c2 { background-color: #cbeed6; }
+window.wp-note .wp-c3 { background-color: #ffd5df; }
+window.wp-note .wp-c4 { background-color: #ffdab5; }
+window.wp-note .wp-c5 { background-color: #e2d6ff; }
+window.wp-note .wp-c6 { background-color: #ffffff; }
+window.wp-note .wp-c7 { background-color: #34363c; color: #faf9f6; }
+
+/* A quiet, wide native separator with a central grip. */
+window.wp-note .wp-split > separator {
+  background-color: alpha(currentColor, .12);
+  background-image: none;
+  box-shadow: none;
+}
+window.wp-note .wp-split > separator.wide {
+  min-width: 7px;
+  min-height: 7px;
+  background-image: linear-gradient(alpha(currentColor, .30), alpha(currentColor, .30));
+  background-repeat: no-repeat;
+  background-position: center;
+}
+window.wp-note .wp-split.vertical > separator.wide { background-size: 38px 2px; }
+window.wp-note .wp-split.horizontal > separator.wide { background-size: 2px 38px; }
+window.wp-note .wp-split > separator.wide:hover { background-color: alpha(currentColor, .20); }
+window.wp-note .wp-task-text, window.wp-note .wp-task-text text {
+  background-color: transparent;
+  box-shadow: none;
+  border-radius: 6px;
+}
+window.wp-note .wp-task-text:focus-within { background-color: alpha(currentColor, .055); }
+window.wp-note .wp-task-text.completed { opacity: .66; }
+window.wp-note .wp-task checkbutton { padding: 0; min-height: 32px; }
+window.wp-note .wp-badge { margin: 0 3px 5px 3px; opacity: .75; }
+window.wp-note .wp-meter trough, window.wp-note .wp-meter progress {
+  min-height: 3px; min-width: 0; border-radius: 2px;
+}
+window.wp-note .wp-meter trough { background-color: alpha(currentColor, .14); }
+window.wp-note .wp-meter progress { background-color: alpha(currentColor, .78); }

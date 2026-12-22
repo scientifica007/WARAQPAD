@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <title>WARAQPAD</title>
+  <defs>
+    <linearGradient id="jade" x2="0.15" y2="1">
+      <stop stop-color="#50d8ae"/>
+      <stop offset="1" stop-color="#128579"/>
+    </linearGradient>
+    <linearGradient id="paper" x1=".25" x2=".6" y2="1">
+      <stop stop-color="#fff6a5"/>
+      <stop offset=".55" stop-color="#ffdf60"/>
+      <stop offset="1" stop-color="#ffbe33"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#b76410"/>
+      <stop offset=".15" stop-color="#df8b1d"/>
+      <stop offset=".72" stop-color="#e99b1b"/>
+      <stop offset="1" stop-color="#ac5810"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".2" y1=".15" x2=".7" y2=".8">
+      <stop stop-color="#fffded"/>
+      <stop offset=".6" stop-color="#fff5bb"/>
+      <stop offset="1" stop-color="#ffdd78"/>
+    </linearGradient>
+    <path id="leaf" d="M35 18h68q13 0 13 13v48q0 6-4 10L91 110q-4 4-10 4H35q-13 0-13-13V31q0-13 13-13Z"/>
+  </defs>
+  <g transform="rotate(-8 56 58)">
+    <rect x="10" y="12" width="91" height="98" rx="14" fill="#16352e" opacity=".16"/>
+    <rect x="10" y="10" width="91" height="98" rx="14" fill="#10695d"/>
+    <rect x="10" y="7" width="91" height="97" rx="14" fill="url(#jade)"/>
+    <path d="M12 20Q13 8 25 8h61" stroke="#a7f8cb" stroke-width="1.5" opacity=".6" fill="none"/>
+  </g>
+  <g transform="rotate(4 69 66)">
+    <use xlink:href="#leaf" y="6" fill="#4c340e" opacity=".16"/>
+    <use xlink:href="#leaf" y="4" fill="url(#edge)"/>
+    <use xlink:href="#leaf" y="2" fill="#ffda56"/>
+    <use xlink:href="#leaf" y="1" fill="#d5951d"/>
+    <use xlink:href="#leaf" fill="url(#paper)"/>
+    <path d="M24 31Q24 20 36 20h67q10 0 11 10" stroke="#fffaca" stroke-width="2" fill="none" opacity=".7"/>
+    <g fill="none" stroke-linecap="round" stroke-width="4.5" stroke="#b57417" opacity=".53">
+      <path d="M41 83h34"/>
+      <path d="M41 95h21"/>
+    </g>
+    <path d="M43 54q3-3 6 0l9 8q11-16 32-28c5-3 8 2 4 6Q75 54 63 73q-4 6-9 0L43 60q-3-3 0-6Z" fill="#154841"/>
+    <path d="M73 114q10-4 9-18-1-14 13-14 13 2 21-7v4q0 6-4 10l-21 21q-4 4-10 4Z" fill="#b36a10" opacity=".36"/>
+    <path d="M79 114q9-4 7-18-1-11 10-11 15 1 20-8v2q0 6-4 10l-21 21q-4 4-10 4Z" fill="url(#fold)"/>
+  </g>
+</svg>

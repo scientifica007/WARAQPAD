@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local WARAQPAD data, backups and exported diagnostics
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.deb
+waraqpad-*.json
+preferences.json

@@ -1,0 +1,18 @@
+.waraq-manager .brand { font-weight: 800; letter-spacing: 1px; }
+.waraq-manager .side { background-color: alpha(@window_fg_color, 0.028); }
+.waraq-manager .navigation-sidebar row { min-height: 24px; padding: 9px 12px; margin: 1px 8px; border-radius: 12px; }
+.waraq-manager .navigation-sidebar row:selected { background-color: alpha(@accent_color, 0.15); color: @window_fg_color; }
+.waraq-manager .navigation-sidebar row:selected image { color: @accent_color; }
+.waraq-manager .side .filter { padding: 0; }
+.waraq-manager .side .filter button { padding: 8px 10px; border-radius: 10px; }
+.waraq-manager .preview { margin: 3px; border-radius: 6px; box-shadow: 0 1px 3px alpha(black,0.16); }
+.waraq-manager .preview-line { background: alpha(black, .20); border-radius: 3px; min-height: 3px; }
+.waraq-manager .row-title { font-size: 1.08em; font-weight: 650; }
+.waraq-manager .summary { font-size: .93em; }
+.waraq-manager .pin-active { color: @accent_color; }
+.waraq-manager .note-list row { padding: 12px; }
+.waraq-manager .note-list { border-radius: 14px; }
+.waraq-manager .note-list row + row { margin-top: 1px; }
+.waraq-manager .note-list row button { min-height: 30px; min-width: 30px; padding: 2px; }
+.waraq-manager .blank { opacity: .82; }
+.waraq-manager .select-bar { padding: 8px; }

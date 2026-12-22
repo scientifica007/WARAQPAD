@@ -1,0 +1,32 @@
+[Desktop Entry]
+Version=1.5
+Type=Application
+Name=WARAQPAD
+GenericName=Sticky Notes
+GenericName[ar]=ملاحظات لاصقة
+GenericName[fr]=Notes adhésives
+Comment=Write sticky notes, check off tasks and set reminders
+Comment[ar]=اكتب ملاحظات لاصقة وتتبّع المهام واضبط التذكيرات
+Comment[fr]=Créez des notes, cochez des tâches et programmez des rappels
+Icon=io.github.scientifica007.WaraqPad
+Exec=waraqpad
+Terminal=false
+StartupNotify=true
+Categories=Utility;GTK;
+Keywords=sticky;notes;reminder;task;checklist;
+Keywords[ar]=ملاحظات;لاصقة;تذكير;مهام;قائمة;
+Keywords[fr]=notes;adhésives;rappel;tâches;liste;
+X-GNOME-UsesNotifications=true
+Actions=new-note;manager;
+
+[Desktop Action new-note]
+Name=New Note
+Name[ar]=ملاحظة جديدة
+Name[fr]=Nouvelle note
+Exec=waraqpad --new
+
+[Desktop Action manager]
+Name=Notes Manager
+Name[ar]=مدير الملاحظات
+Name[fr]=Gestionnaire de notes
+Exec=waraqpad --manager

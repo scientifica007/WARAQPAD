@@ -1,0 +1,14 @@
+Package: waraqpad
+Version: @VERSION@
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: scientifica007 <scientifica007@users.noreply.github.com>
+Homepage: https://github.com/scientifica007/WARAQPAD
+Installed-Size: @SIZE@
+Depends: python3 (>= 3.12), python3-gi, gir1.2-gtk-4.0 (>= 4.14), gir1.2-adw-1 (>= 1.5), libsqlite3-0 (>= 3.37)
+Description: multilingual sticky notes, checklists and reminders for GNOME
+ WARAQPAD keeps notes in separate GTK windows and saves changes locally
+ in SQLite. Search and organize notes in the manager, recover deleted
+ notes and make local backups. The interface supports Arabic, English
+ and French.

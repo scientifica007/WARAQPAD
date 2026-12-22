@@ -1,0 +1,87 @@
+name: Test and package
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      expected_sha256:
+        description: SHA-256 of the locally qualified DEB
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    container: ubuntu:26.04
+    timeout-minutes: 15
+    steps:
+      - name: Prepare disposable build container
+        run: |
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+            ca-certificates git python3 python3-babel python3-gi gir1.2-gtk-4.0 \
+            gir1.2-adw-1 desktop-file-utils appstream util-linux passwd
+          useradd --create-home builder
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test and reproduce the package as an unprivileged user
+        run: |
+          chown -R builder "$GITHUB_WORKSPACE"
+          runuser -u builder -- sh -ec '
+            scripts/unit-tests.sh
+            scripts/build-deb.sh
+            cp dist/SHA256SUMS first-build.sha256
+            scripts/build-deb.sh
+            cmp first-build.sha256 dist/SHA256SUMS
+            scripts/test-package.sh
+          '
+      - name: Check release identity
+        env:
+          EXPECTED: ${{ inputs.expected_sha256 }}
+        run: |
+          cd dist
+          sha256sum -c SHA256SUMS
+          test "$(dpkg-deb -f waraqpad_1.0.0_all.deb Version)" = 1.0.0
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            test "$(cut -d' ' -f1 SHA256SUMS)" = "$EXPECTED"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deb-for-install-test
+          path: |
+            dist/waraqpad_1.0.0_all.deb
+            dist/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 1
+
+  clean-install:
+    needs: check
+    runs-on: ubuntu-latest
+    container: ubuntu:26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: deb-for-install-test
+      - name: Resolve and install only the DEB and its runtime dependencies
+        run: |
+          sha256sum -c SHA256SUMS
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends ./waraqpad_1.0.0_all.deb
+          dpkg --verify waraqpad
+          (cd / && md5sum --quiet -c /var/lib/dpkg/info/waraqpad.md5sums)
+      - name: Check CLI and runtime imports without a display
+        run: |
+          test "$(runuser -u nobody -- waraqpad --version)" = "WARAQPAD 1.0.0"
+          runuser -u nobody -- /usr/bin/python3 -IB - <<'PY'
+          import sys, gi, sqlite3
+          sys.path.insert(0, "/usr/share/waraqpad")
+          gi.require_version("Gtk", "4.0")
+          gi.require_version("Gdk", "4.0")
+          gi.require_version("Adw", "1")
+          from waraqpad import app, dialogs, editor, manager, store, taskrow
+          assert sqlite3.sqlite_version_info >= (3, 37)
+          PY

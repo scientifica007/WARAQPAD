@@ -1,0 +1,18 @@
+#!/usr/bin/python3 -I
+"""Launcher shared by checkout and Debian package."""
+from pathlib import Path
+import os
+import sys
+
+base = Path(__file__).resolve().parent
+lib = base / "src" if (base / "src/waraqpad/__init__.py").is_file() else base.parent / "share/waraqpad"
+sys.path.insert(0, str(lib))
+sys.dont_write_bytecode = True
+os.umask(0o077)
+# Avoid GPU initialization for small, mostly static surfaces. Respect user overrides.
+os.environ.setdefault("GSK_RENDERER", "cairo")
+
+from waraqpad import main
+
+if __name__ == "__main__":
+    sys.exit(main())

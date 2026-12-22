@@ -1,0 +1,726 @@
+# Traduction française de WARAQPAD.
+# Copyright (c) 2026 scientifica007
+# Distributed under the MIT License.
+msgid ""
+msgstr ""
+"Project-Id-Version: WARAQPAD 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/scientifica007/WARAQPAD/issues\n"
+"POT-Creation-Date: 2026-12-21 09:00+0000\n"
+"PO-Revision-Date: 2026-12-21 09:00+0000\n"
+"Last-Translator: WARAQPAD contributors\n"
+"Language: fr\n"
+"Language-Team: French\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: src/waraqpad/app.py
+msgid "Cannot open your notes. Close other sessions and check the data folder."
+msgstr "Impossible d’ouvrir vos notes. Fermez les autres sessions et vérifiez le dossier de données."
+
+#: src/waraqpad/app.py
+msgid "Unable to save. Keep this window open and check free space and permissions."
+msgstr ""
+"Enregistrement impossible. Gardez cette fenêtre ouverte et vérifiez l’espace libre et les "
+"droits d’accès."
+
+#: src/waraqpad/app.py
+msgid "WARAQPAD needs your attention"
+msgstr "WARAQPAD requiert votre attention"
+
+#: src/waraqpad/app.py src/waraqpad/dialogs.py
+msgid "Close"
+msgstr "Fermer"
+
+#: src/waraqpad/app.py
+msgid "WARAQPAD reminder"
+msgstr "Rappel WARAQPAD"
+
+#: src/waraqpad/app.py
+msgid "A note is due. Open WARAQPAD to review it."
+msgstr "Un rappel vient de se déclencher. Ouvrez WARAQPAD pour consulter la note."
+
+#: src/waraqpad/app.py src/waraqpad/dialogs.py
+msgid "Snooze 10 min"
+msgstr "Reporter de 10 min"
+
+#: src/waraqpad/dialogs.py src/waraqpad/editor.py
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/waraqpad/dialogs.py src/waraqpad/manager.py
+msgid "Preferences"
+msgstr "Préférences"
+
+#: src/waraqpad/dialogs.py src/waraqpad/editor.py
+msgid "Appearance"
+msgstr "Apparence"
+
+#: src/waraqpad/dialogs.py
+msgid "Language"
+msgstr "Langue"
+
+#: src/waraqpad/dialogs.py
+msgid "Applies after quitting and reopening."
+msgstr "Quittez puis relancez l’application pour appliquer ce choix."
+
+#: src/waraqpad/dialogs.py
+msgid "System"
+msgstr "Système"
+
+#: src/waraqpad/dialogs.py
+msgid "Theme"
+msgstr "Thème"
+
+#: src/waraqpad/dialogs.py
+msgid "Light"
+msgstr "Clair"
+
+#: src/waraqpad/dialogs.py
+msgid "Dark"
+msgstr "Sombre"
+
+#: src/waraqpad/dialogs.py
+msgid "Reminders"
+msgstr "Rappels"
+
+#: src/waraqpad/dialogs.py
+msgid ""
+"Closing all windows keeps scheduled reminders active. Quit stops reminders. Missed "
+"reminders appear next time you open WARAQPAD."
+msgstr ""
+"Les rappels restent actifs même si vous fermez toutes les fenêtres. La commande « Quitter »"
+" les suspend. Les rappels manqués s’affichent à la prochaine ouverture de WARAQPAD."
+
+#: src/waraqpad/dialogs.py
+msgid "Start at login"
+msgstr "Lancer à l’ouverture de session"
+
+#: src/waraqpad/dialogs.py
+msgid "Requires the installed application."
+msgstr "L’application doit être installée."
+
+#: src/waraqpad/dialogs.py
+msgid "Could not update the startup entry. Check for a custom entry."
+msgstr ""
+"Impossible de modifier le lancement automatique. Vérifiez si une entrée personnalisée "
+"existe déjà."
+
+#: src/waraqpad/dialogs.py src/waraqpad/editor.py
+msgid "Reminder"
+msgstr "Rappel"
+
+#: src/waraqpad/dialogs.py
+msgid "Hour"
+msgstr "Heure"
+
+#: src/waraqpad/dialogs.py
+msgid "Minute"
+msgstr "Minute"
+
+#: src/waraqpad/dialogs.py
+msgid "Once"
+msgstr "Une seule fois"
+
+#: src/waraqpad/dialogs.py
+msgid "Daily"
+msgstr "Tous les jours"
+
+#: src/waraqpad/dialogs.py
+msgid "Weekly"
+msgstr "Toutes les semaines"
+
+#: src/waraqpad/dialogs.py
+msgid "Monthly"
+msgstr "Tous les mois"
+
+#: src/waraqpad/dialogs.py
+msgid "Repeat"
+msgstr "Répétition"
+
+#: src/waraqpad/dialogs.py
+msgid "Local time, 24-hour clock. Keep WARAQPAD running for alerts."
+msgstr "Heure locale sur 24 h. Laissez WARAQPAD ouvert pour recevoir les alertes."
+
+#: src/waraqpad/dialogs.py
+msgid "Remove"
+msgstr "Supprimer"
+
+#: src/waraqpad/dialogs.py
+msgid "Set reminder"
+msgstr "Définir le rappel"
+
+#: src/waraqpad/dialogs.py
+msgid "Choose a valid future date and time."
+msgstr "Choisissez une date et une heure valides dans le futur."
+
+#: src/waraqpad/dialogs.py src/waraqpad/manager.py
+msgid "Untitled"
+msgstr "Sans titre"
+
+#: src/waraqpad/dialogs.py
+msgid "Dismiss"
+msgstr "Ignorer"
+
+#: src/waraqpad/dialogs.py src/waraqpad/manager.py
+msgid "Open"
+msgstr "Ouvrir"
+
+#: src/waraqpad/dialogs.py
+msgid "Export all notes"
+msgstr "Exporter toutes les notes"
+
+#: src/waraqpad/dialogs.py
+msgid "Save diagnostics"
+msgstr "Enregistrer le diagnostic"
+
+#: src/waraqpad/dialogs.py
+msgid "Restore backup"
+msgstr "Restaurer une sauvegarde"
+
+#: src/waraqpad/dialogs.py
+msgid "Import notes"
+msgstr "Importer des notes"
+
+#: src/waraqpad/dialogs.py
+#, python-brace-format
+msgid "Notes added · {count}"
+msgstr "Notes ajoutées · {count}"
+
+#: src/waraqpad/dialogs.py
+msgid "File saved"
+msgstr "Fichier enregistré"
+
+#: src/waraqpad/dialogs.py
+msgid "File already exists. Choose a new name."
+msgstr "Ce fichier existe déjà. Choisissez un autre nom."
+
+#: src/waraqpad/dialogs.py
+msgid "Check the file format, size, permissions and free space."
+msgstr "Vérifiez le format et la taille du fichier, les droits d’accès et l’espace libre."
+
+#: src/waraqpad/dialogs.py
+msgid "Could not access the selected file."
+msgstr "Impossible d’accéder au fichier sélectionné."
+
+#: src/waraqpad/dialogs.py
+msgid "Choose a local file."
+msgstr "Choisissez un fichier local."
+
+#: src/waraqpad/dialogs.py
+msgid "Add notes to this library?"
+msgstr "Ajouter des notes à cette bibliothèque ?"
+
+#: src/waraqpad/dialogs.py
+msgid ""
+"Existing notes stay intact. Copies are added with new IDs. Visible notes become hidden. "
+"Imported reminders will be active."
+msgstr ""
+"Vos notes actuelles restent intactes. Chaque copie reçoit un nouvel identifiant. Les copies"
+" des notes visibles seront masquées. Les rappels importés seront actifs."
+
+#: src/waraqpad/dialogs.py
+msgid "Add notes"
+msgstr "Ajouter les notes"
+
+#: src/waraqpad/dialogs.py src/waraqpad/manager.py
+msgid "Shortcuts and windows"
+msgstr "Raccourcis et fenêtres"
+
+#: src/waraqpad/dialogs.py
+msgid ""
+"Ctrl+N  New note\n"
+"Ctrl+M  Notes Manager\n"
+"Ctrl+F  Search in manager\n"
+"Ctrl+T  Add task\n"
+"Ctrl+L  Bullets\n"
+"Ctrl+R  Reminder\n"
+"Ctrl+D  Duplicate\n"
+"Ctrl+I  Details\n"
+"Ctrl+H  Toggle toolbar\n"
+"Ctrl+W  Close window\n"
+"Ctrl+Q  Quit\n"
+"\n"
+"On GNOME try Alt+Space for window options and Super+Shift+Page Up or Page Down to move a "
+"window between workspaces."
+msgstr ""
+"Ctrl+N  Nouvelle note\n"
+"Ctrl+M  Gestionnaire de notes\n"
+"Ctrl+F  Rechercher dans le gestionnaire\n"
+"Ctrl+T  Ajouter une tâche\n"
+"Ctrl+L  Liste à puces\n"
+"Ctrl+R  Rappel\n"
+"Ctrl+D  Dupliquer\n"
+"Ctrl+I  Détails\n"
+"Ctrl+H  Afficher ou masquer la barre d’outils\n"
+"Ctrl+W  Fermer la fenêtre\n"
+"Ctrl+Q  Quitter\n"
+"\n"
+"Sous GNOME, essayez Alt+Espace pour les options de la fenêtre et Super+Maj+Page haut ou "
+"Super+Maj+Page bas pour passer la fenêtre d’un espace de travail à l’autre."
+
+#: src/waraqpad/editor.py
+msgid "Yellow"
+msgstr "Jaune"
+
+#: src/waraqpad/editor.py
+msgid "Blue"
+msgstr "Bleu"
+
+#: src/waraqpad/editor.py
+msgid "Green"
+msgstr "Vert"
+
+#: src/waraqpad/editor.py
+msgid "Pink"
+msgstr "Rose"
+
+#: src/waraqpad/editor.py
+msgid "Orange"
+msgstr "Orange"
+
+#: src/waraqpad/editor.py
+msgid "Purple"
+msgstr "Violet"
+
+#: src/waraqpad/editor.py
+msgid "White"
+msgstr "Blanc"
+
+#: src/waraqpad/editor.py
+msgid "Dark gray"
+msgstr "Gris foncé"
+
+#: src/waraqpad/editor.py
+msgid "Completed"
+msgstr "Terminée"
+
+#: src/waraqpad/editor.py
+msgid "Task"
+msgstr "Tâche"
+
+#: src/waraqpad/editor.py
+msgid "Task details"
+msgstr "Détails de la tâche"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "Title"
+msgstr "Titre"
+
+#: src/waraqpad/editor.py
+msgid "Note text"
+msgstr "Texte de la note"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "New note"
+msgstr "Nouvelle note"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "Star"
+msgstr "Ajouter aux favoris"
+
+#: src/waraqpad/editor.py
+msgid "Note menu"
+msgstr "Menu de la note"
+
+#: src/waraqpad/editor.py
+msgid "Hide note"
+msgstr "Masquer la note"
+
+#: src/waraqpad/editor.py
+msgid "Bullets"
+msgstr "Liste à puces"
+
+#: src/waraqpad/editor.py
+msgid "Add task"
+msgstr "Ajouter une tâche"
+
+#: src/waraqpad/editor.py
+msgid "Notes manager"
+msgstr "Gestionnaire de notes"
+
+#: src/waraqpad/editor.py
+msgid "Note details"
+msgstr "Détails de la note"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "Duplicate"
+msgstr "Dupliquer"
+
+#: src/waraqpad/editor.py
+msgid "Hide toolbar"
+msgstr "Masquer la barre d’outils"
+
+#: src/waraqpad/editor.py
+msgid "Show toolbar"
+msgstr "Afficher la barre d’outils"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "Archive"
+msgstr "Archiver"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "Move to trash"
+msgstr "Mettre à la corbeille"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "Unstar"
+msgstr "Retirer des favoris"
+
+#: src/waraqpad/editor.py
+msgid "Text is too long for one note."
+msgstr "Ce texte est trop long pour une seule note."
+
+#: src/waraqpad/editor.py
+msgid "Select fewer lines."
+msgstr "Sélectionnez moins de lignes."
+
+#: src/waraqpad/editor.py
+msgid "This checklist is full."
+msgstr "Cette liste de tâches est pleine."
+
+#: src/waraqpad/editor.py
+msgid "Delete this task?"
+msgstr "Supprimer cette tâche ?"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/waraqpad/editor.py
+msgid "Normal"
+msgstr "Normale"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "Medium"
+msgstr "Moyenne"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "High"
+msgstr "Élevée"
+
+#: src/waraqpad/editor.py src/waraqpad/manager.py
+msgid "Priority"
+msgstr "Priorité"
+
+#: src/waraqpad/editor.py
+msgid "Due date"
+msgstr "Échéance"
+
+#: src/waraqpad/editor.py
+msgid "Choose date"
+msgstr "Choisir une date"
+
+#: src/waraqpad/editor.py
+msgid "Group"
+msgstr "Groupe"
+
+#: src/waraqpad/editor.py
+msgid "Tags, separated by commas"
+msgstr "Étiquettes séparées par des virgules"
+
+#: src/waraqpad/editor.py
+msgid "Apply"
+msgstr "Appliquer"
+
+#: src/waraqpad/editor.py
+msgid "Paper color"
+msgstr "Couleur du papier"
+
+#: src/waraqpad/editor.py
+msgid "Text color"
+msgstr "Couleur du texte"
+
+#: src/waraqpad/editor.py
+msgid "Automatic text color"
+msgstr "Couleur du texte automatique"
+
+#: src/waraqpad/editor.py
+msgid "Text color adjusted for contrast."
+msgstr "Couleur du texte ajustée pour améliorer le contraste."
+
+#: src/waraqpad/editor.py
+msgid "Font size"
+msgstr "Taille de la police"
+
+#: src/waraqpad/manager.py
+msgid "Notes Manager"
+msgstr "Gestionnaire de notes"
+
+#: src/waraqpad/manager.py
+msgid "All notes"
+msgstr "Toutes les notes"
+
+#: src/waraqpad/manager.py
+msgid "Visible"
+msgstr "Visibles"
+
+#: src/waraqpad/manager.py
+msgid "Hidden"
+msgstr "Masquées"
+
+#: src/waraqpad/manager.py
+msgid "Starred"
+msgstr "Favoris"
+
+#: src/waraqpad/manager.py
+msgid "Archived"
+msgstr "Archivées"
+
+#: src/waraqpad/manager.py
+msgid "Trash"
+msgstr "Corbeille"
+
+#: src/waraqpad/manager.py
+msgid "All groups"
+msgstr "Tous les groupes"
+
+#: src/waraqpad/manager.py
+msgid "All tags"
+msgstr "Toutes les étiquettes"
+
+#: src/waraqpad/manager.py
+msgid "Open matching notes"
+msgstr "Ouvrir les notes correspondantes"
+
+#: src/waraqpad/manager.py
+msgid "Hide matching notes"
+msgstr "Masquer les notes correspondantes"
+
+#: src/waraqpad/manager.py
+msgid "Create local backup"
+msgstr "Créer une sauvegarde locale"
+
+#: src/waraqpad/manager.py
+msgid "Restore backup…"
+msgstr "Restaurer une sauvegarde…"
+
+#: src/waraqpad/manager.py
+msgid "Export JSON…"
+msgstr "Exporter au format JSON…"
+
+#: src/waraqpad/manager.py
+msgid "Import JSON…"
+msgstr "Importer un fichier JSON…"
+
+#: src/waraqpad/manager.py
+msgid "Save diagnostics…"
+msgstr "Enregistrer le diagnostic…"
+
+#: src/waraqpad/manager.py
+msgid "About WARAQPAD"
+msgstr "À propos de WARAQPAD"
+
+#: src/waraqpad/manager.py
+msgid "Quit"
+msgstr "Quitter"
+
+#: src/waraqpad/manager.py
+msgid "Show sidebar"
+msgstr "Afficher le volet latéral"
+
+#: src/waraqpad/manager.py
+msgid "Main menu"
+msgstr "Menu principal"
+
+#: src/waraqpad/manager.py
+msgid "Review"
+msgstr "Consulter"
+
+#: src/waraqpad/manager.py
+msgid "Search notes and tasks"
+msgstr "Rechercher des notes et des tâches"
+
+#: src/waraqpad/manager.py
+msgid "Last edited"
+msgstr "Modification"
+
+#: src/waraqpad/manager.py
+msgid "Created"
+msgstr "Création"
+
+#: src/waraqpad/manager.py
+msgid "Sort by"
+msgstr "Trier par"
+
+#: src/waraqpad/manager.py
+msgid "Select notes"
+msgstr "Sélectionner des notes"
+
+#: src/waraqpad/manager.py
+msgid "Show more"
+msgstr "Afficher plus"
+
+#: src/waraqpad/manager.py
+msgid "Hide"
+msgstr "Masquer"
+
+#: src/waraqpad/manager.py
+msgid "Unable to read the notes database."
+msgstr "Impossible de lire la base de données des notes."
+
+#: src/waraqpad/manager.py
+#, python-brace-format
+msgid "Reminders due · {count}"
+msgstr "Rappels en attente · {count}"
+
+#: src/waraqpad/manager.py
+msgid "A place for your thoughts"
+msgstr "Un espace pour vos idées"
+
+#: src/waraqpad/manager.py
+msgid "No notes here"
+msgstr "Aucune note ici"
+
+#: src/waraqpad/manager.py
+msgid "Write a note, add tasks or set a reminder."
+msgstr "Rédigez une note, ajoutez des tâches ou définissez un rappel."
+
+#: src/waraqpad/manager.py
+msgid "Try another filter or search."
+msgstr "Essayez un autre filtre ou une autre recherche."
+
+#: src/waraqpad/manager.py
+msgid "Select note"
+msgstr "Sélectionner la note"
+
+#: src/waraqpad/manager.py
+msgid "Restore"
+msgstr "Restaurer"
+
+#: src/waraqpad/manager.py
+msgid "Reminder…"
+msgstr "Rappel…"
+
+#: src/waraqpad/manager.py
+msgid "Delete permanently…"
+msgstr "Supprimer définitivement…"
+
+#: src/waraqpad/manager.py
+msgid "Note actions"
+msgstr "Actions de la note"
+
+#: src/waraqpad/manager.py
+#, python-brace-format
+msgid "Selected · {count}"
+msgstr "Sélection · {count}"
+
+#: src/waraqpad/manager.py
+#, python-brace-format
+msgid "Open {count} windows?"
+msgstr "Ouvrir {count} fenêtres ?"
+
+#: src/waraqpad/manager.py
+msgid "Large batches can use considerable memory."
+msgstr "Ouvrir de nombreuses fenêtres peut consommer beaucoup de mémoire."
+
+#: src/waraqpad/manager.py
+msgid "Delete permanently?"
+msgstr "Supprimer définitivement ?"
+
+#: src/waraqpad/manager.py
+msgid "This note cannot be recovered from the trash."
+msgstr "Vous ne pourrez plus récupérer cette note dans la corbeille."
+
+#: src/waraqpad/manager.py
+#, python-brace-format
+msgid "Backup saved · {name}"
+msgstr "Sauvegarde enregistrée · {name}"
+
+msgid "Smart layout"
+msgstr "Disposition intelligente"
+
+msgid "Classic"
+msgstr "Classique"
+
+msgid "Adjustable split"
+msgstr "Séparation réglable"
+
+msgid "Tasks only"
+msgstr "Tâches seules"
+
+msgid "Text only"
+msgstr "Texte seul"
+
+msgid "Tasks on the right"
+msgstr "Tâches à droite"
+
+msgid "Tasks on the left"
+msgstr "Tâches à gauche"
+
+msgid "Layout and tasks"
+msgstr "Disposition et tâches"
+
+msgid "Text and tasks"
+msgstr "Texte et tâches"
+
+msgid "Reset divider"
+msgstr "Réinitialiser la séparation"
+
+msgid "Sort tasks"
+msgstr "Trier les tâches"
+
+msgid "Hide completed"
+msgstr "Masquer les tâches terminées"
+
+msgid "Show completed"
+msgstr "Afficher les tâches terminées"
+
+msgid "Manual order"
+msgstr "Ordre manuel"
+
+msgid "Pending first"
+msgstr "À faire en premier"
+
+msgid "Move up"
+msgstr "Monter"
+
+msgid "Move down"
+msgstr "Descendre"
+
+msgid "Choose manual order to move tasks."
+msgstr "Choisissez l’ordre manuel pour déplacer les tâches."
+
+msgid "Local backups"
+msgstr "Sauvegardes locales"
+
+msgid "Automatic backup"
+msgstr "Sauvegarde automatique"
+
+msgid "Off"
+msgstr "Désactivée"
+
+msgid "Automatic copies to keep"
+msgstr "Copies automatiques à conserver"
+
+msgid "While running, save a verified copy when due. Only older automatic copies are rotated."
+msgstr "Une copie vérifiée est créée à échéance si l’application est ouverte. Seules les anciennes copies automatiques sont supprimées."
+
+msgid "Automatic backup failed. Check free space and permissions."
+msgstr "Échec de la sauvegarde automatique. Vérifiez l’espace disponible et les permissions."
+
+msgid "Test session"
+msgstr "Session de test"
+
+msgid "Record technical events and memory samples only. No text or keystrokes. Starting again replaces the previous recording. Quitting clears it."
+msgstr "Seuls les événements techniques et les mesures de mémoire sont enregistrés. Aucun texte ni frappe. Un nouvel enregistrement remplace le précédent. Quitter efface la session."
+
+msgid "Export session report"
+msgstr "Exporter le rapport de session"
+
+msgid "Clear session"
+msgstr "Effacer la session"
+
+msgid "Stop recording"
+msgstr "Arrêter l’enregistrement"
+
+msgid "Start recording"
+msgstr "Démarrer l’enregistrement"
+
+msgid "Recording locally"
+msgstr "Enregistrement local en cours"
+
+msgid "Recording off"
+msgstr "Enregistrement désactivé"

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.scientifica007.WaraqPad</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>WARAQPAD</name>
+  <summary>Keep sticky notes, tasks and reminders on your desktop</summary>
+  <summary xml:lang="ar">احتفظ بالملاحظات اللاصقة والمهام والتذكيرات على سطح المكتب</summary>
+  <summary xml:lang="fr">Gardez vos notes, tâches et rappels sur votre bureau</summary>
+  <developer id="io.github.scientifica007">
+    <name>scientifica007</name>
+  </developer>
+  <description>
+    <p>Write on individual sticky notes in Arabic, English or French.
+    Choose a color, add a checklist and set a reminder.
+    Find notes by text, tag or group in the notes manager.</p>
+    <p xml:lang="ar">اكتب على أوراق لاصقة مستقلة بالعربية أو الإنجليزية أو الفرنسية.
+    اختر لونًا وأضف قائمة مهام واضبط تذكيرًا.
+    ابحث في مدير الملاحظات حسب النص أو الوسم أو المجموعة.</p>
+    <p xml:lang="fr">Rédigez des notes indépendantes en arabe, en anglais ou en français.
+    Choisissez une couleur, ajoutez une liste de tâches et programmez un rappel.
+    Retrouvez vos notes par texte, étiquette ou groupe.</p>
+    <p>Notes are saved automatically on this computer. You can work offline
+    and make local backups without an account.</p>
+    <p xml:lang="ar">تُحفظ الملاحظات تلقائيًا على هذا الحاسوب. يمكنك العمل دون اتصال
+    وإنشاء نسخ احتياطية محلية دون حساب.</p>
+    <p xml:lang="fr">Les notes sont enregistrées automatiquement sur cet ordinateur.
+    Vous pouvez travailler hors ligne et créer des sauvegardes locales sans compte.</p>
+  </description>
+  <launchable type="desktop-id">io.github.scientifica007.WaraqPad.desktop</launchable>
+  <provides>
+    <binary>waraqpad</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <translation type="gettext">waraqpad</translation>
+  <url type="homepage">https://github.com/scientifica007/WARAQPAD</url>
+  <url type="bugtracker">https://github.com/scientifica007/WARAQPAD/issues</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-22" type="stable"/>
+    <release version="1.0.0-rc3" date="2026-12-21" type="development"/>
+    <release version="1.0.0-rc2" date="2026-12-21" type="development"/>
+    <release version="1.0.0-rc1" date="2026-12-20" type="development"/>
+  </releases>
+</component>
