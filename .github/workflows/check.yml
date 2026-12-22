@@ -24,6 +24,11 @@ jobs:
             ca-certificates git python3 python3-babel python3-gi gir1.2-gtk-4.0 \
             gir1.2-adw-1 desktop-file-utils appstream util-linux passwd
           useradd --create-home builder
+          # Ubuntu's minimal image filters docs and translations at unpack time.
+          # Restore only this package's files so every checksum can be verified.
+          printf '%s\n' 'path-include=/usr/share/doc/waraqpad/*' \
+            'path-include=/usr/share/locale/*/LC_MESSAGES/waraqpad.mo' \
+            > /etc/dpkg/dpkg.cfg.d/zz-waraqpad
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
@@ -36,6 +41,7 @@ jobs:
             cp dist/SHA256SUMS first-build.sha256
             scripts/build-deb.sh
             cmp first-build.sha256 dist/SHA256SUMS
+            cat dist/SHA256SUMS
             scripts/test-package.sh
           '
       - name: Check release identity
@@ -68,7 +74,14 @@ jobs:
           name: deb-for-install-test
       - name: Resolve and install only the DEB and its runtime dependencies
         run: |
+          cat /etc/os-release
           sha256sum -c SHA256SUMS
+          sha256sum waraqpad_1.0.0_all.deb
+          # Ubuntu's minimal image filters docs and translations at unpack time.
+          # Restore only this package's files so every checksum can be verified.
+          printf '%s\n' 'path-include=/usr/share/doc/waraqpad/*' \
+            'path-include=/usr/share/locale/*/LC_MESSAGES/waraqpad.mo' \
+            > /etc/dpkg/dpkg.cfg.d/zz-waraqpad
           apt-get update
           DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends ./waraqpad_1.0.0_all.deb
           dpkg --verify waraqpad
